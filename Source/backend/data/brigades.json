@@ -1,0 +1,19 @@
+[
+  {
+    "id": "brigade-assembly",
+    "name": "Монтажная бригада",
+    "description": "Работы по монтажу оборудования и подготовке рабочих мест",
+    "foremanId": "user-foreman",
+    "createdAt": "2026-06-01T09:00:00.000Z",
+    "updatedAt": "2026-06-01T09:00:00.000Z"
+  },
+  {
+    "id": "brigade-service",
+    "name": "Сервисная бригада",
+    "description": "Ремонтные и профилактические работы",
+    "foremanId": "user-foreman",
+    "createdAt": "2026-06-01T09:10:00.000Z",
+    "updatedAt": "2026-06-01T09:10:00.000Z"
+  }
+]
+

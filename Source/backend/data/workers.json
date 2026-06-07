@@ -1,0 +1,25 @@
+[
+  {
+    "id": "worker-orlov",
+    "userId": "user-worker",
+    "brigadeId": "brigade-assembly",
+    "position": "Слесарь-сборщик",
+    "qualification": "4 разряд",
+    "phone": "+7 900 100-20-30",
+    "status": "ACTIVE",
+    "createdAt": "2026-06-01T09:20:00.000Z",
+    "updatedAt": "2026-06-01T09:20:00.000Z"
+  },
+  {
+    "id": "worker-kim",
+    "userId": null,
+    "brigadeId": "brigade-service",
+    "position": "Электромонтер",
+    "qualification": "5 разряд",
+    "phone": "+7 900 200-30-40",
+    "status": "ACTIVE",
+    "createdAt": "2026-06-01T09:30:00.000Z",
+    "updatedAt": "2026-06-01T09:30:00.000Z"
+  }
+]
+

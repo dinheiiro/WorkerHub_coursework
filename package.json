@@ -1,0 +1,21 @@
+{
+  "name": "workerhub-coursework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WorkerHub coursework package",
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "dev": "concurrently \"C:\\xampp\\php\\php.exe -S 127.0.0.1:3000 -t Source/backend/public\" \"npm run dev -w frontend\"",
+    "backend": "C:\\xampp\\php\\php.exe -S 127.0.0.1:3000 -t Source/backend/public",
+    "frontend": "npm run dev -w frontend",
+    "build": "npm run build -w frontend",
+    "test": "npm run build -w frontend"
+  },
+  "workspaces": [
+    "Source/frontend"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
+

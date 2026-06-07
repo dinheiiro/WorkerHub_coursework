@@ -1,0 +1,32 @@
+[
+  {
+    "id": "user-admin",
+    "name": "Администратор системы",
+    "email": "admin@workerhub.local",
+    "age": 35,
+    "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "roleId": "role-admin",
+    "createdAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": "user-foreman",
+    "name": "Илья Сафонов",
+    "email": "foreman@workerhub.local",
+    "age": 41,
+    "passwordHash": "50d2cec061dab3dc059c09b0bc8e167214fb9780739242687386e3ab978d68b3",
+    "roleId": "role-foreman",
+    "createdAt": "2026-06-01T08:05:00.000Z",
+    "updatedAt": "2026-06-01T08:05:00.000Z"
+  },
+  {
+    "id": "user-worker",
+    "name": "Никита Орлов",
+    "email": "worker@workerhub.local",
+    "age": 29,
+    "passwordHash": "312bba6ac1c4274943d7d3c1f346e8e27310c731e407ce5592d82f0d101fbff1",
+    "roleId": "role-worker",
+    "createdAt": "2026-06-01T08:10:00.000Z",
+    "updatedAt": "2026-06-01T08:10:00.000Z"
+  }
+]

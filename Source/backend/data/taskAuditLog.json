@@ -1,0 +1,11 @@
+[
+  {
+    "id": "audit-001",
+    "taskId": "task-001",
+    "oldStatus": "NEW",
+    "newStatus": "IN_PROGRESS",
+    "changedBy": "user-foreman",
+    "changedAt": "2026-06-01T10:30:00.000Z"
+  }
+]
+

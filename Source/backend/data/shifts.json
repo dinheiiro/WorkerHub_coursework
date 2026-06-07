@@ -1,0 +1,27 @@
+[
+  {
+    "id": "shift-001",
+    "workerId": "worker-orlov",
+    "brigadeId": "brigade-assembly",
+    "date": "2026-06-03",
+    "startTime": "08:00",
+    "endTime": "16:00",
+    "location": "Цех 1",
+    "status": "PLANNED",
+    "createdAt": "2026-06-01T10:00:00.000Z",
+    "updatedAt": "2026-06-01T10:00:00.000Z"
+  },
+  {
+    "id": "shift-002",
+    "workerId": "worker-kim",
+    "brigadeId": "brigade-service",
+    "date": "2026-06-03",
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "location": "Склад оборудования",
+    "status": "PLANNED",
+    "createdAt": "2026-06-01T10:05:00.000Z",
+    "updatedAt": "2026-06-01T10:05:00.000Z"
+  }
+]
+

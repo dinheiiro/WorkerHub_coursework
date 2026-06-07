@@ -1,0 +1,18 @@
+[
+  {
+    "id": "role-admin",
+    "name": "ADMIN",
+    "title": "Администратор"
+  },
+  {
+    "id": "role-foreman",
+    "name": "FOREMAN",
+    "title": "Бригадир"
+  },
+  {
+    "id": "role-worker",
+    "name": "WORKER",
+    "title": "Рабочий"
+  }
+]
+

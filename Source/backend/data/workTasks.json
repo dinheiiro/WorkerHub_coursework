@@ -1,0 +1,27 @@
+[
+  {
+    "id": "task-001",
+    "title": "Подготовить рабочее место",
+    "description": "Проверить инструмент, средства защиты и доступность материалов",
+    "assignedTo": "worker-orlov",
+    "brigadeId": "brigade-assembly",
+    "shiftId": "shift-001",
+    "priority": "HIGH",
+    "status": "IN_PROGRESS",
+    "createdAt": "2026-06-01T10:20:00.000Z",
+    "updatedAt": "2026-06-01T10:30:00.000Z"
+  },
+  {
+    "id": "task-002",
+    "title": "Проверить электрощит",
+    "description": "Провести визуальный осмотр и зафиксировать результат",
+    "assignedTo": "worker-kim",
+    "brigadeId": "brigade-service",
+    "shiftId": "shift-002",
+    "priority": "MEDIUM",
+    "status": "NEW",
+    "createdAt": "2026-06-01T10:25:00.000Z",
+    "updatedAt": "2026-06-01T10:25:00.000Z"
+  }
+]
+
